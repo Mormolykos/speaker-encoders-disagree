@@ -1,0 +1,10 @@
+# Everything needed to recompute the paper's statistics from data/.
+#
+# Deliberately small: the analyses read a CSV of cosine scores, so none of the
+# speaker-encoder machinery is required to check them. The model libraries
+# (torch, torchaudio, speechbrain, soundfile) are needed only by code/extraction/,
+# which cannot run here anyway because the audio is not released.
+
+numpy>=1.24
+spkproof>=0.3.0     # the reference EER estimator the analyses check themselves against
+matplotlib>=3.7     # figures only

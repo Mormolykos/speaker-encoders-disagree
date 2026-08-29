@@ -1,0 +1,38 @@
+cff-version: 1.2.0
+message: "If you use this data or code, please cite the paper it belongs to."
+title: "Speaker encoders disagree under expressive speech: a fourteen-encoder benchmark on a parallel emotional corpus"
+abstract: >-
+  Fourteen speaker-verification encoders were run on an identical, frozen list of
+  11,935 trials drawn from a parallel emotional corpus in which eight speakers
+  each produce the same 1,360 sentences in six phonation states. Holding lexical
+  content constant while phonation varies separates what is said from how it is
+  said. Equal error rate spans 0.047 to 0.233 across the panel on the same audio;
+  29 of 91 pairwise comparisons survive Holm-Bonferroni correction. The encoder
+  that ships inside a widely used open-source TTS system has the highest error of
+  the fourteen, for every speaker and every condition, with all thirteen of its
+  comparisons surviving correction; the mechanism is impostor-score compression
+  rather than degraded genuine scores. Parameter count does not order the panel
+  (Spearman rho = +0.135). Intervals come from a vertex bootstrap over speakers.
+  This repository contains the score tables, the analysis code and the full
+  decision record, including ten retracted claims.
+type: dataset
+authors:
+  - given-names: Panagiotis
+    family-names: Gkilis
+    email: bedvibe@bedvibe.studio
+    orcid: "https://orcid.org/0009-0007-3805-170X"
+identifiers:
+  - type: doi
+    value: 10.5281/zenodo.22158030
+    description: Concept DOI, always resolving to the newest version
+repository-code: "https://github.com/Mormolykos/speaker-encoders-disagree"
+license: MIT
+date-released: "2026-08-29"
+keywords:
+  - speaker verification
+  - speaker embedding
+  - expressive speech
+  - emotional speech
+  - equal error rate
+  - benchmark
+  - reproducibility

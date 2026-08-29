@@ -1,0 +1,22 @@
+__pycache__/
+*.pyc
+.venv/
+venv/
+
+# Never, under any circumstances. These are the private side of the work:
+# the corpus, the embeddings derived from it, and generated audio.
+emb_cache/
+refs/
+out/
+*.wav
+*.npy
+*.pt
+*.ckpt
+
+# Run artifacts. The committed results live in docs/; a local re-run should not
+# show up as a diff.
+_run_*.log
+code/*.md
+code/*.png
+code/*.log
+code/figures/
